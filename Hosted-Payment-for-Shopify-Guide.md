@@ -8,6 +8,8 @@
 
 * Open the installation URL above, your page will be redirected to a login page to authorized the installation of the  Hosted Payment for Shopify.
 
+![](http://www.awesomescreenshot.com/image/995915/2cdd860d98c5cb36067bae582ebb4d4d)
+
 * After login, you will be redirected to the installation page. Click on the **Add payment gateway**
 
 * Then navigate to Settings --> Payments, you will see MOLPay Hosted Payment, click on Edit and fill in the Merchant ID and verify Key provided by MOLPay.
