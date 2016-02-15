@@ -12,10 +12,16 @@
 
 * After login, you will be redirected to the installation page. Click on the **Add payment gateway**
 
+![](http://www.molpay.com/v3/images/shopify/2.png)
+
 * Then navigate to Settings --> Payments, you will see MOLPay Hosted Payment, click on Edit and fill in the Merchant ID and verify Key provided by MOLPay.
+
+![](http://www.molpay.com/v3/images/shopify/3.png)
 
 * Click Save.
 
 ## Making Payment
 
 * Proceed with the checkout, you will see payment gateway selection, select MOLPay then click the **Complete Order**.
+
+![](http://www.molpay.com/v3/images/shopify/4.png)
