@@ -8,7 +8,7 @@
 
 * Open the installation URL above, your page will be redirected to a login page to authorized the installation of the  Hosted Payment for Shopify.
 
-![](http://www.awesomescreenshot.com/image/995915/2cdd860d98c5cb36067bae582ebb4d4d)
+![](http://www.molpay.com/v3/images/shopify/1.png)
 
 * After login, you will be redirected to the installation page. Click on the **Add payment gateway**
 
