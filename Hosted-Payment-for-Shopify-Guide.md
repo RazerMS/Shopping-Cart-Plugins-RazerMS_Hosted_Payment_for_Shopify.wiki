@@ -4,6 +4,9 @@
 ### Installation URL:
 > **https://www.shopify.com/login?redirect=authorize_gateway%2F1030316**
 
+### Callback URL:
+> **https://www.onlinepayment.com.my/MOLPay/API/shopify/shopify_callback.php**
+
 ## Getting Started
 
 * Open the installation URL above, your page will be redirected to a login page to authorized the installation of the  Hosted Payment for Shopify.
