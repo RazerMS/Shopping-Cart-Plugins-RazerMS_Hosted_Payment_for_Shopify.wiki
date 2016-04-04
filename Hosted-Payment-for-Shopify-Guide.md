@@ -4,9 +4,6 @@
 ### Installation URL:
 > **https://www.shopify.com/login?redirect=authorize_gateway%2F1030316**
 
-### Callback URL:
-Need to set this on merchant admin.
-> **https://www.onlinepayment.com.my/MOLPay/API/shopify/shopify_callback.php**
 
 ## Getting Started
 
