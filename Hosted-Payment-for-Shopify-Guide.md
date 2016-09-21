@@ -26,3 +26,13 @@
 * Proceed with the checkout, you will see payment gateway selection, select MOLPay then click the **Complete Order**.
 
 ![](http://www.molpay.com/v3/images/shopify/4.png)
+
+# Troubleshooting
+
+* Error when checkout: 
+
+> There was a problem with the payment service. Please select a different payment method or try again later.
+
+## Solution
+
+Remove existing MOLPay payment option and follow this guide again until MOLPay Hosted Payment appear.
