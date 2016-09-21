@@ -33,6 +33,8 @@
 
 > There was a problem with the payment service. Please select a different payment method or try again later.
 
+![](http://www.molpay.com/v3/images/shopify/error.jpg)
+
 ## Solution
 
 Remove existing MOLPay payment option and follow this guide again until MOLPay Hosted Payment appear.
