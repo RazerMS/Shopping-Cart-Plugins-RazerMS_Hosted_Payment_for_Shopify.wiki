@@ -1,5 +1,4 @@
-
-# Hosted Payment for Shopify Guide
+# WORK IN PROGRESS
 
 ### Installation URL:
 > **https://www.shopify.com/login?redirect=%2Fadmin%2Fauthorize_gateway%2F1053703**
