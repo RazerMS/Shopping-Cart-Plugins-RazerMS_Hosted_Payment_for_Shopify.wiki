@@ -4,7 +4,7 @@
 NOTE: if nothing happened after logging in to shopify account, try manually entering the following URL 
 in the address bar
 
-https://www.shopify.com/admin/authorize_gateway/1053703
+https://<your shopify store address>/admin/authorize_gateway/1053703
 ```
 
 ## Getting Started
