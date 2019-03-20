@@ -15,20 +15,14 @@ https://www.shopify.com/admin/authorize_gateway/1053703
 
 * After login, you will be redirected to the installation page. Click on the **Install payment provider**
 
-* Then navigate to Settings --> Payment providers, under box Alternative payments --> Select additional payment method, you will see MOLPay Hosted Payment, fill in the Merchant ID and verify Key provided by MOLPay.
+* Then navigate to Settings --> Payment providers, under box Alternative payments --> Select additional payment method, you will see MOLPay - APACPay Hosted Payment, fill in the Merchant ID and verify Key provided by APACPay / MOLPay.
 
-![](https://molpay.com/v3/images/shopify/shopify_step1.png)
-![](https://molpay.com/v3/images/shopify/shopify_step2.png)
-![](https://molpay.com/v3/images/shopify/shopify_step3.png)
-![](https://molpay.com/v3/images/shopify/shopify_step4.png)
 
 * Click Save.
 
 ## Making Payment
 
 * Proceed with the checkout, you will see payment gateway selection, select MOLPay then click the **Complete Order**.
-
-![](http://www.molpay.com/v3/images/shopify/4.png)
 
 # Troubleshooting
 
@@ -40,4 +34,4 @@ https://www.shopify.com/admin/authorize_gateway/1053703
 
 ## Solution
 
-Remove existing MOLPay payment option and follow this guide again until MOLPay Hosted Payment appear.
+1. Please check your verify key at shopify dashboard (We recommend to re-enter it and save)
