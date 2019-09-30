@@ -10,10 +10,10 @@
 NOTE: if nothing happened after logging in to shopify account, try manually entering the following URL 
 in the address bar
 
-https://www.shopify.com/admin/authorize_gateway/1030316
+https://<your-shopify-shop>.myshopify.com/admin/authorize_gateway/1030316
 
 # sandbox
-https://www.shopify.com/admin/authorize_gateway/1053052
+https://<your-shopify-shop>.myshopify.com/admin/authorize_gateway/1053052
 ```
 
 ## Getting Started
