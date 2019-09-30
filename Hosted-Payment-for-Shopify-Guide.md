@@ -3,11 +3,17 @@
 
 ### Installation URL:
 > **https://www.shopify.com/login?redirect=%2Fadmin%2Fauthorize_gateway%2F1030316**
+
+#### Sandbox URL:
+> **https://www.shopify.com/login?redirect=%2Fadmin%2Fauthorize_gateway%2F1053052**
 ```
 NOTE: if nothing happened after logging in to shopify account, try manually entering the following URL 
 in the address bar
 
 https://www.shopify.com/admin/authorize_gateway/1030316
+
+# sandbox
+https://www.shopify.com/admin/authorize_gateway/1053052
 ```
 
 ## Getting Started
