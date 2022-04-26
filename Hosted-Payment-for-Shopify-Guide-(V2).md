@@ -2,13 +2,6 @@
 ### Installation URL:
 > **https://apps.shopify.com/razer-merchant-services**
 
-```
-NOTE: if nothing happened after logging in to Shopify account, try manually entering the following URL 
-in the address bar
-
-https://<your-shopify-shop>.myshopify.com/admin/authorize_gateway/1030316
-
-```
 
 ## Getting Started
 
