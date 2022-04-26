@@ -27,7 +27,8 @@ https://<your-shopify-shop>.myshopify.com/admin/authorize_gateway/1030316
 
 
 * Soon, merchants will be redirected back to the Shopify Store page, with the Pop-up form displaying the app successfully installed. Merchants need to enter their account credentials before being able to use the payment app.
-* Merchant can go to the Merchant Portal(https://portal.merchant.razer.com/index.php?mod=authentication&opt=login) , under Merchant Profile > General Info to locate the Verify & Secret Key.
+
+* Merchant can go to the [Merchant Portal](https://portal.merchant.razer.com/index.php?mod=authentication&opt=login) , under Merchant Profile > General Info to locate the Verify & Secret Key.
 
 ![image](https://user-images.githubusercontent.com/34327646/165216990-9ce43249-de79-4afa-b2ea-f6f593984edd.png)
 
@@ -68,7 +69,7 @@ https://<your-shopify-shop>.myshopify.com/admin/authorize_gateway/1030316
 ![image](https://user-images.githubusercontent.com/34327646/165217387-ff522546-726d-4511-994c-92c24e557fd1.png)
 
 
-** For existing merchants acknowledgement, the existing app will expire on 30th June which indicates the merchant will no longer be able to transact through the old application services. **
+## For existing merchants acknowledgement, the existing app will expire on 30th June which indicates the merchant will no longer be able to transact through the old application services.
 
 
 # Troubleshooting
