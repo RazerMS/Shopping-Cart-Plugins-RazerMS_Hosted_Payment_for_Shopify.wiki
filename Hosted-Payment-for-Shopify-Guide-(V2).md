@@ -1,6 +1,4 @@
 
-# Hosted Payment for Shopify Guide
-
 ### Installation URL:
 > **https://apps.shopify.com/razer-merchant-services**
 
