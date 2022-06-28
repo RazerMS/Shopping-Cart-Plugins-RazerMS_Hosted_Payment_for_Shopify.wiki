@@ -1,6 +1,6 @@
 
 ### Installation URL:
-> **https://apps.shopify.com/razer-merchant-services**
+> **https://accounts.shopify.com/store-login?redirect=settings%2Fpayments%2Falternative-providers%2F1058395**
 
 
 ## Getting Started
