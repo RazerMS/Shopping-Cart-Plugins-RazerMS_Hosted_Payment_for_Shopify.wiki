@@ -21,7 +21,7 @@
 
 * Merchant can go to the [Merchant Portal](https://portal.merchant.razer.com/index.php?mod=authentication&opt=login) , under Merchant Profile > General Info to locate the Verify & Secret Key.
 
-![image](https://user-images.githubusercontent.com/34327646/165216990-9ce43249-de79-4afa-b2ea-f6f593984edd.png)
+![image_2022_07_25T07_15_10_064Z](https://user-images.githubusercontent.com/34327646/180720110-5a52121e-eb6e-4a3a-ac2f-87e7b9e00ff2.png)
 
 
 *  After clicking the submit button, merchants will be redirected to the Payments Settings page.
