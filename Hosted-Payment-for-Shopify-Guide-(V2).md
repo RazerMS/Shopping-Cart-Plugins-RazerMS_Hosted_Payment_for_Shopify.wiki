@@ -60,7 +60,7 @@
 ![image](https://user-images.githubusercontent.com/34327646/165217387-ff522546-726d-4511-994c-92c24e557fd1.png)
 
 
-### For existing merchants acknowledgement, the existing app will expire on 30th June which indicates the merchant will no longer be able to transact through the old application services.
+### For existing merchants acknowledgement, the existing app will expire on 30th June 2022 which indicates the merchant will no longer be able to transact through the old application services.
 
 
 # Troubleshooting
