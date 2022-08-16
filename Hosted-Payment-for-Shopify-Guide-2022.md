@@ -19,7 +19,7 @@
 
 * Soon, merchants will be redirected back to the Shopify Store page, with the Pop-up form displaying the app successfully installed. Merchants need to enter their account credentials before being able to use the payment app.
 
-* Merchant can go to the [Merchant Portal](https://portal.merchant.razer.com/index.php?mod=authentication&opt=login) , under Merchant Profile > General Info to locate the Verify & Secret Key.
+* Merchant can go to the [Merchant Portal](https://portal.merchant.razer.com/index.php?mod=authentication&opt=login) , under Transactions > Settings to locate the Verify & Secret Key.
 
 ![Group 47](https://user-images.githubusercontent.com/34327646/180917152-113c81ac-7143-45df-9dae-db40144c27c4.png)
 
